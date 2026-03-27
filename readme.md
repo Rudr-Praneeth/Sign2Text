@@ -1,7 +1,7 @@
 # SIGNTEXT - A SIGN LANGUAGE CONVERSION MODEL
 
 ## PROJECT OVERVIEW
-ScgnText is a ASL - American Sign Language Transaltor Model built using a hybrid combination of LSTM-CNN neural networks. The main differentiator of the project comes from the usage of Openpose to extract key points helping improve efficiency using simple Neural Network models.
+Sign2Text is a ASL - American Sign Language Transaltor Model built using a hybrid combination of LSTM-CNN neural networks. The main differentiator of the project comes from the usage of Openpose to extract key points helping improve efficiency using simple Neural Network models.
 
 ---
 
